@@ -35,7 +35,7 @@
 
 ## 🔗 Projeto Irmão / Sister Project
 
-* **WebNAS P2P Enterprise (Versão Web / Browser):** `https://github.com`
+* **WebNAS P2P Enterprise (Versão Web / Browser):** `[https://github.com](https://mlopes75.github.io/wne/)`
 
 ---
 
