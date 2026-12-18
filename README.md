@@ -26,7 +26,7 @@
 
 ## 📥 Instalação / Installation
 
-1. Vai à secção **Releases** deste repositório: `https://github.com`  
+1. Vai à secção **Releases** deste repositório: [`**Releases do OpenNAS Mobile**`](https://github.com/mlopes75/open-nas/releases/tag/v1.0.0)  
    *Go to the **Releases** section of this repository.*
 2. Descarrega o ficheiro `.apk` mais recente e instala no teu dispositivo Android.  
    *Download the latest `.apk` file and install it on your Android device.*
@@ -35,7 +35,7 @@
 
 ## 🔗 Projeto Irmão / Sister Project
 
-* **WebNAS P2P Enterprise (Versão Web / Browser):** `[https://github.com](https://mlopes75.github.io/wne/)`
+* **WebNAS P2P Enterprise (Versão Web / Browser):** [Abrir WebNAS (WNE)](https://mlopes75.github.io/wne/) — [Repositório GitHub](https://github.com)
 
 ---
 
@@ -46,4 +46,4 @@ Distribuído sob a licença **GNU Affero General Public License v3.0 (AGPL-3.0)*
 
 Copyright (C) 2026 — Autor do OpenNAS Mobile & WebNAS P2P Enterprise.
 
-Texto completo / *Full license text*: `https://gnu.org`
+Texto completo / *Full license text*:  [GNU AGPL v3.0](https://gnu.org)
