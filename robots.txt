@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://github.com/mlopes75/open-nas/blob/main/sitemap.xml
+Sitemap: Sitemap: https://mlopes75.github.io/open-nas/sitemap.xml
+
